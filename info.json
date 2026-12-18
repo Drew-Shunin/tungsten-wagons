@@ -1,0 +1,10 @@
+{
+  "name": "tungsten-wagons",
+  "version": "0.0.1",
+  "title": "tungsten wagons",
+  "author": "drew",
+  "factorio_version": "2.1",
+  "dependencies": ["base >= 2.1", "space-age >= 2.1"],
+  "description": "Tungsten cargo and fluid wagons with increased capacity.",
+  "space_travel_required": true
+}
